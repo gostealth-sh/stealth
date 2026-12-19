@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    // The repository root, not this package: stats-check.ts reads the app's deployment record (apps/web/lib), so it is
+    // typechecked from here.
+    "rootDir": "../.."
+  },
+  "include": ["src", "test", "scripts"]
+}

@@ -1,0 +1,505 @@
+{
+ "recorded": "2026-12-15",
+ "from": "POST https://api.relay.link/quote",
+ "request": {
+  "user": "0x2222222222222222222222222222222222222222",
+  "recipient": "0x3333333333333333333333333333333333333333",
+  "originChainId": 1337,
+  "destinationChainId": 56,
+  "originCurrency": "0x00000000000000000000000000000000",
+  "destinationCurrency": "0x0000000000000000000000000000000000000000",
+  "amount": "2000000000",
+  "tradeType": "EXACT_INPUT"
+ },
+ "response": {
+  "requestId": "0x17973524688b54ab74f806a6610679d367bea0d41b92f9cf5c045dbe0a4c7216",
+  "steps": [
+   {
+    "id": "authorize",
+    "action": "Sign nonce-mapping for the deposit",
+    "description": "Sign the message that maps the deposit to the order",
+    "kind": "signature",
+    "items": [
+     {
+      "status": "incomplete",
+      "data": {
+       "sign": {
+        "signatureKind": "eip712",
+        "domain": {
+         "name": "RelayNonceMapping",
+         "version": "2",
+         "chainId": 1,
+         "verifyingContract": "0x0000000000000000000000000000000000000000"
+        },
+        "types": {
+         "NonceMapping": [
+          {
+           "name": "chainId",
+           "type": "string"
+          },
+          {
+           "name": "wallet",
+           "type": "address"
+          },
+          {
+           "name": "depositor",
+           "type": "address"
+          },
+          {
+           "name": "id",
+           "type": "bytes32"
+          },
+          {
+           "name": "nonce",
+           "type": "uint256"
+          }
+         ]
+        },
+        "value": {
+         "chainId": "hyperliquid",
+         "wallet": "0x2222222222222222222222222222222222222222",
+         "nonce": 1797352468707,
+         "id": "0x6db666a9d1cefc054bffb220165fd8cf578a65fda558113ce972506fc27bd7b4",
+         "depositor": "0x2222222222222222222222222222222222222222"
+        },
+        "primaryType": "NonceMapping"
+       },
+       "post": {
+        "endpoint": "/authorize",
+        "method": "POST",
+        "body": {
+         "type": "nonce-mapping",
+         "walletChainId": 1337,
+         "wallet": "0x2222222222222222222222222222222222222222",
+         "nonce": 1797352468707,
+         "id": "0x6db666a9d1cefc054bffb220165fd8cf578a65fda558113ce972506fc27bd7b4",
+         "depositor": "0x2222222222222222222222222222222222222222",
+         "signatureChainId": 1
+        }
+       }
+      }
+     }
+    ],
+    "requestId": "0x17973524688b54ab74f806a6610679d367bea0d41b92f9cf5c045dbe0a4c7216"
+   },
+   {
+    "id": "deposit",
+    "action": "Confirm transaction in your wallet",
+    "description": "Depositing funds to the relayer to execute the swap for BNB",
+    "kind": "transaction",
+    "items": [
+     {
+      "status": "incomplete",
+      "data": {
+       "action": {
+        "type": "sendAsset",
+        "parameters": {
+         "hyperliquidChain": "Mainnet",
+         "destination": "0x66cf0aace1b4e562593bec10ec7868fba9932224",
+         "sourceDex": "",
+         "destinationDex": "",
+         "token": "USDC:0x6d1e7cde53ba9467b783cb7c530ce054",
+         "amount": "20.000000",
+         "fromSubAccount": "",
+         "nonce": 1797352468707
+        }
+       },
+       "nonce": 1797352468707,
+       "eip712Types": {
+        "HyperliquidTransaction:SendAsset": [
+         {
+          "name": "hyperliquidChain",
+          "type": "string"
+         },
+         {
+          "name": "destination",
+          "type": "string"
+         },
+         {
+          "name": "sourceDex",
+          "type": "string"
+         },
+         {
+          "name": "destinationDex",
+          "type": "string"
+         },
+         {
+          "name": "token",
+          "type": "string"
+         },
+         {
+          "name": "amount",
+          "type": "string"
+         },
+         {
+          "name": "fromSubAccount",
+          "type": "string"
+         },
+         {
+          "name": "nonce",
+          "type": "uint64"
+         }
+        ]
+       },
+       "eip712PrimaryType": "HyperliquidTransaction:SendAsset"
+      },
+      "check": {
+       "endpoint": "/intents/status?requestId=0x17973524688b54ab74f806a6610679d367bea0d41b92f9cf5c045dbe0a4c7216",
+       "method": "GET"
+      }
+     }
+    ],
+    "requestId": "0x17973524688b54ab74f806a6610679d367bea0d41b92f9cf5c045dbe0a4c7216",
+    "depositAddress": ""
+   }
+  ],
+  "fees": {
+   "gas": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   },
+   "relayer": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "8636000",
+    "amountFormatted": "0.08636",
+    "amountUsd": "0.086338",
+    "minimumAmount": "8636000"
+   },
+   "relayerGas": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "55800",
+    "amountFormatted": "0.000558",
+    "amountUsd": "0.000558",
+    "minimumAmount": "55800"
+   },
+   "relayerService": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "8580200",
+    "amountFormatted": "0.085802",
+    "amountUsd": "0.085780",
+    "minimumAmount": "8580200"
+   },
+   "app": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   },
+   "subsidized": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   }
+  },
+  "details": {
+   "operation": "swap",
+   "sender": "0x2222222222222222222222222222222222222222",
+   "recipient": "0x3333333333333333333333333333333333333333",
+   "currencyIn": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "2000000000",
+    "amountFormatted": "20.0",
+    "amountUsd": "19.994862",
+    "minimumAmount": "2000000000"
+   },
+   "currencyOut": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "46129723698050792",
+    "amountFormatted": "0.046129723698050792",
+    "amountUsd": "19.835232",
+    "minimumAmount": "45207129224089776"
+   },
+   "refundCurrency": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "2000000000",
+    "amountFormatted": "20.0",
+    "amountUsd": "19.994862",
+    "minimumAmount": "2000000000"
+   },
+   "totalImpact": {
+    "usd": "-0.159630",
+    "percent": "-0.80"
+   },
+   "swapImpact": {
+    "usd": "-0.073292",
+    "percent": "-0.37"
+   },
+   "expandedPriceImpact": {
+    "swap": {
+     "usd": "-0.127080"
+    },
+    "execution": {
+     "usd": "-0.020555"
+    },
+    "relay": {
+     "usd": "-0.011994"
+    },
+    "app": {
+     "usd": "0"
+    },
+    "sponsored": {
+     "usd": "0"
+    }
+   },
+   "rate": "0.00230648618490254",
+   "slippageTolerance": {
+    "total": "200",
+    "origin": {
+     "usd": "0.000000",
+     "value": "0",
+     "percent": "0.00"
+    },
+    "destination": {
+     "usd": "0.396705",
+     "value": "922594473961016",
+     "percent": "2.00"
+    }
+   },
+   "timeEstimate": 1,
+   "userBalance": "42050000000",
+   "isFixedRate": false,
+   "marketRateCharge": null,
+   "route": {
+    "origin": {
+     "inputCurrency": {
+      "currency": {
+       "chainId": 1337,
+       "address": "0x00000000000000000000000000000000",
+       "symbol": "USDC",
+       "name": "USDC (Perps)",
+       "decimals": 8,
+       "metadata": {
+        "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+        "verified": true
+       }
+      },
+      "amount": "2000000000",
+      "amountFormatted": "20.0",
+      "amountUsd": "19.994862",
+      "minimumAmount": "2000000000"
+     },
+     "outputCurrency": {
+      "currency": {
+       "chainId": 1337,
+       "address": "0x00000000000000000000000000000000",
+       "symbol": "USDC",
+       "name": "USDC (Perps)",
+       "decimals": 8,
+       "metadata": {
+        "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+        "verified": true
+       }
+      },
+      "amount": "2000000000",
+      "amountFormatted": "20.0",
+      "amountUsd": "19.994862",
+      "minimumAmount": "2000000000"
+     },
+     "router": "relay"
+    },
+    "destination": {
+     "inputCurrency": {
+      "currency": {
+       "chainId": 56,
+       "address": "0x0000000000000000000000000000000000000000",
+       "symbol": "BNB",
+       "name": "Binance Coin",
+       "decimals": 18,
+       "metadata": {
+        "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+        "verified": true
+       }
+      },
+      "amount": "46129723698050792",
+      "amountFormatted": "0.046129723698050792",
+      "amountUsd": "19.835232",
+      "minimumAmount": "45207129224089776"
+     },
+     "outputCurrency": {
+      "currency": {
+       "chainId": 56,
+       "address": "0x0000000000000000000000000000000000000000",
+       "symbol": "BNB",
+       "name": "Binance Coin",
+       "decimals": 18,
+       "metadata": {
+        "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+        "verified": true
+       }
+      },
+      "amount": "46129723698050792",
+      "amountFormatted": "0.046129723698050792",
+      "amountUsd": "19.835232",
+      "minimumAmount": "45207129224089776"
+     },
+     "router": "relay"
+    }
+   }
+  },
+  "protocol": {
+   "v2": {
+    "orderId": "0x6db666a9d1cefc054bffb220165fd8cf578a65fda558113ce972506fc27bd7b4",
+    "hubType": "onchain",
+    "orderData": {
+     "version": "v1",
+     "solverChainId": "base",
+     "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+     "salt": "0xb3829e4529108150808a970189afd3f6673a3fd2bec9abca76ddebb454b69a4f",
+     "inputs": [
+      {
+       "payment": {
+        "chainId": "hyperliquid",
+        "currency": "0x00000000000000000000000000000000",
+        "amount": "2000000000",
+        "weight": "1"
+       },
+       "refunds": [
+        {
+         "chainId": "hyperliquid",
+         "recipient": "0x2222222222222222222222222222222222222222",
+         "currency": "0x00000000000000000000000000000000",
+         "minimumAmount": "0",
+         "deadline": 1797957268,
+         "extraData": "0x"
+        },
+        {
+         "chainId": "bnb",
+         "recipient": "0x3333333333333333333333333333333333333333",
+         "currency": "0x0000000000000000000000000000000000000000",
+         "minimumAmount": "0",
+         "deadline": 1797957268,
+         "extraData": "0x0000000000000000000000000729e2a4716d9f7dd17858d5d504426d228697f7"
+        }
+       ]
+      }
+     ],
+     "output": {
+      "chainId": "bnb",
+      "payments": [
+       {
+        "recipient": "0x3333333333333333333333333333333333333333",
+        "currency": "0x0000000000000000000000000000000000000000",
+        "minimumAmount": "45207129224089776",
+        "expectedAmount": "46129723698050792"
+       }
+      ],
+      "calls": [],
+      "deadline": 1797957268,
+      "extraData": "0x0000000000000000000000000729e2a4716d9f7dd17858d5d504426d228697f7"
+     },
+     "fees": []
+    },
+    "paymentDetails": {
+     "chainId": "hyperliquid",
+     "depository": "0x66cf0aace1b4e562593bec10ec7868fba9932224",
+     "currency": "0x00000000000000000000000000000000",
+     "amount": "2000000000"
+    }
+   }
+  },
+  "deprecation": {
+   "message": "POST /quote is deprecated. Migrate to POST /quote/v3 with an API key or access token. Relay reduces the POST /quote rate limit in stages from January 9, 2027. Relay retires POST /quote on February 23, 2027.",
+   "deprecatedAt": "2026-11-25T00:00:00Z",
+   "migrationGuide": "https://docs.relay.link/references/api/api_guides/migrating-to-quote-v3",
+   "throttledFrom": "2027-01-09T00:00:00Z",
+   "sunsetAt": "2027-02-23T00:00:00Z",
+   "successor": "https://api.relay.link/quote/v3"
+  }
+ }
+}

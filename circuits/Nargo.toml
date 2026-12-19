@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/note", "crates/transact", "crates/provenance"]
+default-member = "crates/transact"

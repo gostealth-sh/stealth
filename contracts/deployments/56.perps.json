@@ -1,0 +1,19 @@
+{
+  "abandonAfter": 2592000,
+  "admin": "0x00953907099f7e7F26418265A2b28C40381F06E6",
+  "asterBroker": 1,
+  "asterNative": "0xfdAE1bA7C826aBDc4c99903c8056f82a1A04a615",
+  "asterVault": "0x128463A60784c4D3f46c23Af3f65Ed859Ba87974",
+  "asterVaultImplementation": "0x9a183b1E8939d7a7bd49C47ab0AD540f8aa07360",
+  "boxCodeHash": "0xeee47f6c1629c35daaf817c47de9c89f86d9780c133adc37468a0eb20718a326",
+  "bridge": "0x04E5Ea92a5867518ea0723aEeA08bFa4e376c0Ff",
+  "chainId": 56,
+  "deployer": "0x00953907099f7e7F26418265A2b28C40381F06E6",
+  "guardian": "0x00953907099f7e7F26418265A2b28C40381F06E6",
+  "implementation": "0x53352D6e941A6A3d600Cd7403fEc70CA8250b5e8",
+  "implementationCodehash": "0x9fdcee8750d8cc8a23af0be343a6d6e45c608c1b8c15c1f31f8294700703dfdd",
+  "lateGrace": 259200,
+  "solc": "0.8.39",
+  "upgrader": "0x00953907099f7e7F26418265A2b28C40381F06E6",
+  "vault": "0x8cE50B204Dac14D08E5177681d83a2a40e00483C"
+}

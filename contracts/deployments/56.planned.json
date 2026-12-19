@@ -1,0 +1,9 @@
+{
+  "chainId": 56,
+  "collector": "0xbD1A440453Ec39A2EAc8bc41b8CfF1390F16637B",
+  "deployer": "0x00953907099f7e7F26418265A2b28C40381F06E6",
+  "hasher": "0x44B74D528D6cd826D0CC7668Dd01673A062D150d",
+  "stealthBurner": "0x324E8d759907Dd6B3e4f69E3e6D68caB935589D5",
+  "vault": "0x8cE50B204Dac14D08E5177681d83a2a40e00483C",
+  "version": "stealth-v1"
+}

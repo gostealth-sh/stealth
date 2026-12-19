@@ -1,0 +1,7 @@
+[package]
+name = "note"
+type = "lib"
+authors = [""]
+
+[dependencies]
+poseidon = { tag = "v0.3.0", git = "https://github.com/noir-lang/poseidon" }

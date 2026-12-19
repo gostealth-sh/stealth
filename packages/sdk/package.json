@@ -1,0 +1,67 @@
+{
+  "name": "@stealth/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript SDK for stealth: private BNB and tokens on BNB Chain. Key derivation, note scanning, local zero-knowledge proofs, shielding, private sends, unshields, payment links, private addresses, payment receipts and proofs of origin.",
+  "license": "MIT",
+  "homepage": "https://docs.gostealth.sh/docs/developers/integrations#the-sdk",
+  "keywords": [
+    "stealth",
+    "privacy",
+    "zero-knowledge",
+    "noir",
+    "bnb-chain",
+    "hyperliquid",
+    "aster",
+    "erc-4337",
+    "sdk"
+  ],
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm typecheck:test",
+    "typecheck:test": "tsc -p tsconfig.test.json"
+  },
+  "dependencies": {
+    "@aztec-foundation/bb.js": "6.1.0",
+    "@noble/ciphers": "2.4.0",
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@noir-lang/noir_js": "1.0.0",
+    "viem": "2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.6",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./abi": "./src/abi.ts",
+    "./analytics": "./src/analytics.ts",
+    "./aster": "./src/aster.ts",
+    "./deposit": "./src/deposit.ts",
+    "./fees": "./src/fees.ts",
+    "./hyperliquid": "./src/hyperliquid/index.ts",
+    "./link": "./src/link.ts",
+    "./payment-receipt": "./src/payment-receipt.ts",
+    "./perps": "./src/perps.ts",
+    "./private-address-link": "./src/private-address-link.ts",
+    "./reads": "./src/reads.ts",
+    "./slippage": "./src/slippage.ts",
+    "./stream": "./src/stream.ts",
+    "./swap": "./src/swap.ts",
+    "./worker": "./src/worker.ts",
+    "./worker-entry": "./src/worker-entry.ts"
+  },
+  "sideEffects": [
+    "./src/worker-entry.ts"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}

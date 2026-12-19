@@ -1,0 +1,7 @@
+packages:
+  - "packages/*"
+
+# No dependency runs an install script: esbuild and msgpackr-extract get their native code from optional dependencies.
+allowBuilds:
+  esbuild: false
+  msgpackr-extract: false

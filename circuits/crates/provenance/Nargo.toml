@@ -1,0 +1,8 @@
+[package]
+name = "provenance"
+type = "bin"
+authors = [""]
+
+[dependencies]
+note = { path = "../note" }
+poseidon = { tag = "v0.3.0", git = "https://github.com/noir-lang/poseidon" }

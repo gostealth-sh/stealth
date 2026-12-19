@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# circuits
+circuits/**/target/
+circuits/crates/transact/Prover.toml
+circuits/.toolchain/
+
+# local deployments
+contracts/deployments/31337.*
+contracts/deployments/*.pending.json

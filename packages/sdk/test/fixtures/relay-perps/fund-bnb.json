@@ -1,0 +1,395 @@
+{
+ "recorded": "2026-12-15",
+ "from": "POST https://api.relay.link/quote",
+ "request": {
+  "user": "0x3333333333333333333333333333333333333333",
+  "recipient": "0x2222222222222222222222222222222222222222",
+  "refundTo": "0x3333333333333333333333333333333333333333",
+  "originChainId": 56,
+  "destinationChainId": 1337,
+  "originCurrency": "0x0000000000000000000000000000000000000000",
+  "destinationCurrency": "0x00000000000000000000000000000000",
+  "amount": "50000000000000000",
+  "tradeType": "EXACT_INPUT"
+ },
+ "response": {
+  "requestId": "0x1797352445fb9701c8e1a4083a159c7a5a6462631b1b69f681edd70056bb9502",
+  "steps": [
+   {
+    "id": "deposit",
+    "action": "Confirm transaction in your wallet",
+    "description": "Depositing funds to the relayer to execute the swap for USDC",
+    "kind": "transaction",
+    "items": [
+     {
+      "status": "incomplete",
+      "data": {
+       "from": "0x3333333333333333333333333333333333333333",
+       "to": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
+       "data": "0x49290c1c0000000000000000000000003333333333333333333333333333333333333333601dd9bf0618ab4ad8ba253b79cc3c8fa886b70fb908c26aadeb161348e2d042",
+       "value": "50000000000000000",
+       "chainId": 56,
+       "gas": "32698",
+       "maxFeePerGas": "64000000",
+       "maxPriorityFeePerGas": "64000000"
+      },
+      "check": {
+       "endpoint": "/intents/status?requestId=0x1797352445fb9701c8e1a4083a159c7a5a6462631b1b69f681edd70056bb9502",
+       "method": "GET"
+      }
+     }
+    ],
+    "requestId": "0x1797352445fb9701c8e1a4083a159c7a5a6462631b1b69f681edd70056bb9502",
+    "depositAddress": ""
+   }
+  ],
+  "fees": {
+   "gas": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "2092672000000",
+    "amountFormatted": "0.000002092672",
+    "amountUsd": "0.000900",
+    "minimumAmount": "2092672000000"
+   },
+   "relayer": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "151399559819628",
+    "amountFormatted": "0.000151399559819628",
+    "amountUsd": "0.065100",
+    "minimumAmount": "151399559819628"
+   },
+   "relayerGas": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   },
+   "relayerService": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "151399559819628",
+    "amountFormatted": "0.000151399559819628",
+    "amountUsd": "0.065100",
+    "minimumAmount": "151399559819628"
+   },
+   "app": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   },
+   "subsidized": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "0",
+    "amountFormatted": "0.0",
+    "amountUsd": "0",
+    "minimumAmount": "0"
+   }
+  },
+  "details": {
+   "operation": "swap",
+   "sender": "0x3333333333333333333333333333333333333333",
+   "recipient": "0x2222222222222222222222222222222222222222",
+   "currencyIn": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "50000000000000000",
+    "amountFormatted": "0.05",
+    "amountUsd": "21.499405",
+    "minimumAmount": "50000000000000000"
+   },
+   "currencyOut": {
+    "currency": {
+     "chainId": 1337,
+     "address": "0x00000000000000000000000000000000",
+     "symbol": "USDC",
+     "name": "USDC (Perps)",
+     "decimals": 8,
+     "metadata": {
+      "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+      "verified": true
+     }
+    },
+    "amount": "2143146200",
+    "amountFormatted": "21.431462",
+    "amountUsd": "21.425957",
+    "minimumAmount": "2100283200"
+   },
+   "refundCurrency": {
+    "currency": {
+     "chainId": 56,
+     "address": "0x0000000000000000000000000000000000000000",
+     "symbol": "BNB",
+     "name": "Binance Coin",
+     "decimals": 18,
+     "metadata": {
+      "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+      "verified": true
+     }
+    },
+    "amount": "50000000000000000",
+    "amountFormatted": "0.05",
+    "amountUsd": "21.499405",
+    "minimumAmount": "50000000000000000"
+   },
+   "totalImpact": {
+    "usd": "-0.073448",
+    "percent": "-0.34"
+   },
+   "swapImpact": {
+    "usd": "-0.008348",
+    "percent": "-0.04"
+   },
+   "expandedPriceImpact": {
+    "swap": {
+     "usd": "-0.040550"
+    },
+    "execution": {
+     "usd": "-0.02"
+    },
+    "relay": {
+     "usd": "-0.012899"
+    },
+    "app": {
+     "usd": "0"
+    },
+    "sponsored": {
+     "usd": "0"
+    }
+   },
+   "rate": "428.62924",
+   "slippageTolerance": {
+    "total": "200",
+    "origin": {
+     "usd": "0.000000",
+     "value": "0",
+     "percent": "0.00"
+    },
+    "destination": {
+     "usd": "0.428519",
+     "value": "42863000",
+     "percent": "2.00"
+    }
+   },
+   "timeEstimate": 1,
+   "userBalance": "0",
+   "isFixedRate": false,
+   "marketRateCharge": null,
+   "route": {
+    "origin": {
+     "inputCurrency": {
+      "currency": {
+       "chainId": 56,
+       "address": "0x0000000000000000000000000000000000000000",
+       "symbol": "BNB",
+       "name": "Binance Coin",
+       "decimals": 18,
+       "metadata": {
+        "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+        "verified": true
+       }
+      },
+      "amount": "50000000000000000",
+      "amountFormatted": "0.05",
+      "amountUsd": "21.499405",
+      "minimumAmount": "50000000000000000"
+     },
+     "outputCurrency": {
+      "currency": {
+       "chainId": 56,
+       "address": "0x0000000000000000000000000000000000000000",
+       "symbol": "BNB",
+       "name": "Binance Coin",
+       "decimals": 18,
+       "metadata": {
+        "logoURI": "https://assets.relay.link/icons/currencies/bnb.png",
+        "verified": true
+       }
+      },
+      "amount": "50000000000000000",
+      "amountFormatted": "0.05",
+      "amountUsd": "21.499405",
+      "minimumAmount": "50000000000000000"
+     },
+     "router": "relay"
+    },
+    "destination": {
+     "inputCurrency": {
+      "currency": {
+       "chainId": 1337,
+       "address": "0x00000000000000000000000000000000",
+       "symbol": "USDC",
+       "name": "USDC (Perps)",
+       "decimals": 8,
+       "metadata": {
+        "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+        "verified": true
+       }
+      },
+      "amount": "2143146200",
+      "amountFormatted": "21.431462",
+      "amountUsd": "21.425957",
+      "minimumAmount": "2100283200"
+     },
+     "outputCurrency": {
+      "currency": {
+       "chainId": 1337,
+       "address": "0x00000000000000000000000000000000",
+       "symbol": "USDC",
+       "name": "USDC (Perps)",
+       "decimals": 8,
+       "metadata": {
+        "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png",
+        "verified": true
+       }
+      },
+      "amount": "2143146200",
+      "amountFormatted": "21.431462",
+      "amountUsd": "21.425957",
+      "minimumAmount": "2100283200"
+     },
+     "router": "relay"
+    }
+   }
+  },
+  "protocol": {
+   "v2": {
+    "orderId": "0x601dd9bf0618ab4ad8ba253b79cc3c8fa886b70fb908c26aadeb161348e2d042",
+    "hubType": "onchain",
+    "orderData": {
+     "version": "v1",
+     "solverChainId": "base",
+     "solver": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+     "salt": "0x8052380dab947edf2181434b5147a0c790a7445fdc15ce691575b293c91ca633",
+     "inputs": [
+      {
+       "payment": {
+        "chainId": "bnb",
+        "currency": "0x0000000000000000000000000000000000000000",
+        "amount": "50000000000000000",
+        "weight": "1"
+       },
+       "refunds": [
+        {
+         "chainId": "bnb",
+         "recipient": "0x3333333333333333333333333333333333333333",
+         "currency": "0x0000000000000000000000000000000000000000",
+         "minimumAmount": "0",
+         "deadline": 1797957246,
+         "extraData": "0x0000000000000000000000000729e2a4716d9f7dd17858d5d504426d228697f7"
+        },
+        {
+         "chainId": "hyperliquid",
+         "recipient": "0x2222222222222222222222222222222222222222",
+         "currency": "0x00000000000000000000000000000000",
+         "minimumAmount": "0",
+         "deadline": 1797957246,
+         "extraData": "0x"
+        }
+       ]
+      }
+     ],
+     "output": {
+      "chainId": "hyperliquid",
+      "payments": [
+       {
+        "recipient": "0x2222222222222222222222222222222222222222",
+        "currency": "0x00000000000000000000000000000000",
+        "minimumAmount": "2100283200",
+        "expectedAmount": "2143146200"
+       }
+      ],
+      "calls": [],
+      "deadline": 1797957246,
+      "extraData": "0x"
+     },
+     "fees": []
+    },
+    "paymentDetails": {
+     "chainId": "bnb",
+     "depository": "0x4cd00e387622c35bddb9b4c962c136462338bc31",
+     "currency": "0x0000000000000000000000000000000000000000",
+     "amount": "50000000000000000"
+    }
+   }
+  },
+  "deprecation": {
+   "message": "POST /quote is deprecated. Migrate to POST /quote/v3 with an API key or access token. Relay reduces the POST /quote rate limit in stages from January 9, 2027. Relay retires POST /quote on February 23, 2027.",
+   "deprecatedAt": "2026-11-25T00:00:00Z",
+   "migrationGuide": "https://docs.relay.link/references/api/api_guides/migrating-to-quote-v3",
+   "throttledFrom": "2027-01-09T00:00:00Z",
+   "sunsetAt": "2027-02-23T00:00:00Z",
+   "successor": "https://api.relay.link/quote/v3"
+  }
+ }
+}
